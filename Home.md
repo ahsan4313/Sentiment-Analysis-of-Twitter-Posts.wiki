@@ -1,0 +1,6 @@
+Welcome to the Sentiment-Analysis-of-Twitter-Posts wiki!
+
+
+# Abstract
+Due to ever increasing usage of social media, people tend to excessively put up their thoughts on trending topics. Views of people about some topic can vary a lot so we planned to analyze twitter posts regarding trends in Pakistan. We have done some literature surveys for analyzing the previous research in this area. We will apply different machine learning algorithms on our data set to achieve accurate results. Using this analysis, we will conclude public opinion on trending topics. People will use our application to observe the collective opinion about a specific event and can know the collective thoughts of others. In our web application, we people can check the replication of tweets by finding the sentiments of a twitter user using Naïve Bayes classifier. Here we will also compare the results between different classifiers. We will also compare the results between clustering algorithms.
+In our project, we people have done clustering on our tweets for finding the same words using in tweets for making cluster. Here we will extract the similar feature of tweets for some specific topic. By doing this, we can analyze how people are thinking about some specific topic.
